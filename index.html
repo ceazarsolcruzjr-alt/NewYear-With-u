@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Love Story, 2025 to 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#4a0d1f;--ink:#12040a;--gold:#e8c987;--blush:#f2b8c0;--cream:#fbf1e1}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font:300 17px/1.7 Jost,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2,h3,.big{font-family:'Cormorant Garamond',serif;line-height:1.15}
+h2{font-size:clamp(2rem,8vw,3.6rem);color:var(--gold);margin-bottom:1rem}
+section{min-height:100vh;padding:90px 20px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;background:radial-gradient(circle at 50% 30%,var(--wine),var(--ink) 75%)}
+.big{font-size:clamp(5rem,32vw,13rem);font-weight:700;color:var(--gold);text-shadow:0 0 40px #e8c98788}
+button{font:500 1rem Jost,sans-serif;color:var(--cream);background:#7a1632;border:1px solid var(--gold);border-radius:40px;padding:12px 24px;cursor:pointer;transition:.25s}
+button:hover{transform:scale(1.05);box-shadow:0 0 22px var(--gold)}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:40}
+#intro{position:fixed;inset:0;background:#000;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;transition:opacity 1.5s}
+#intro>*{opacity:0;transition:opacity 1.6s,transform 4s}#intro .big{transform:scale(.6)}#intro>.on{opacity:1;transform:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;overflow-x:auto;background:#12040acc;backdrop-filter:blur(8px)}
+nav a{color:var(--cream);text-decoration:none;padding:12px;white-space:nowrap;font-size:.85rem;margin:auto}nav a.on{color:var(--gold);border-bottom:2px solid var(--gold)}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--gold);z-index:21}
+#msg,#travel{position:fixed;inset:0;z-index:35;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;background:#12040af2}
+#line{width:min(500px,100%)}#line path{stroke:var(--gold);stroke-width:2;fill:none;stroke-dasharray:8;animation:d 1s linear infinite}@keyframes d{to{stroke-dashoffset:-16}}
+#count{display:grid;grid-template-columns:repeat(3,90px);gap:10px}#count div{border:1px solid #e8c98766;border-radius:12px;padding:8px;font-size:.75rem}#count b{display:block;font:700 2rem 'Cormorant Garamond',serif;color:var(--gold)}
+#env{width:min(300px,90%);aspect-ratio:3/2;background:linear-gradient(25deg,#7a1632 49%,#8f2140 50%);border-radius:8px;display:grid;place-items:center;font-size:3rem}
+#paper{display:none;background:var(--cream);color:#3a0b18;max-width:620px;padding:30px 22px;text-align:left;white-space:pre-wrap;font:500 1.2rem/1.6 'Cormorant Garamond',serif;animation:u 2s}@keyframes u{from{opacity:0;transform:translateY(60px) scaleY(.3)}}
+#forever p{opacity:0;transition:opacity 1.5s}#forever p.on{opacity:1}
+.tool{position:fixed;bottom:14px;z-index:25;padding:10px 14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<canvas id="fx"></canvas><div id="bar"></div>
+<div id="intro">
+<p class="big" style="font-size:1.8rem">Every beautiful story starts somewhere…</p>
+<p class="big" style="font-size:1.8rem">And ours started in 2025.</p>
+<div class="big" id="iy">2025</div>
+<p>One message. Two hearts. One unexpected beautiful journey.</p>
+<button id="start">Start our journey ❤️</button>
+</div>
+<nav><a href="#home">Home</a><a href="#journey">Our Journey</a><a href="#ldr">Our LDR</a><a href="#letter">Love Letter</a><a href="#forever">Forever</a></nav>
+
+<section id="home"><div class="big">2025</div><h2>The year our story began.</h2><p>2025 was our beginning. 2026 tested our patience. 2027 is another chapter we will write together.</p><div><div id="yt"></div></div><button data-a="secret">Click me, Bebuu!</button><button data-a="kiss">Send me a kiss 💋</button></section>
+
+<section id="journey"><div class="big">2026</div><h2>The year we learned to love, wait, understand, and stay.</h2><p>2025: where it all began<br>2026: learning to love from afar<br>2027: still choosing each other</p><button data-a="travel">Travel to 2027 ✨</button></section>
+
+<section id="ldr"><h2>Different places, but still one heart.</h2>
+<svg id="line" viewBox="0 0 400 130"><path d="M50 100Q200 -20 350 100"/><text x="28" y="118" font-size="42">❤️</text><text x="328" y="118" font-size="42">❤️</text></svg>
+<p>Distance is temporary. What we're building is worth waiting for.</p><div id="count"></div>
+<p>Every second, every minute, every hour, and every day matters because we're choosing each other despite the distance.</p></section>
+
+<section id="letter"><h2>A message from me to Bebuu</h2><div id="env">🌹</div><button id="open">Open your letter, Bebuu 💌</button>
+<div id="paper">HAPPY NEW YEAR, BEBUUU!! ❤️🎆
+
+Thank you for having you, Thank you for the love, care, supports bebuu, I'm so blessed to have you in my life.
+
+Adayo ka man kanyak ita bebuu duray dnak man makitkita don't worry bebuu, naka singsingpet nak dtoy, arapaap ko ag abroad bebuu esuu kastoy lang siguro talaga ananusan lang kahit makati na betlog ko sayo!! HAHHAH
+
+Happy New Year, wish you the best, Praying that this relationship will work and I hope worth to wait bebu, na wala tayong pag sisihan bandana huli.
+
+Adayo pay nakaya ta mesa tawen nga LDR bebuu nagudwa tan kasanon to langen bassit pay nga anus, adda kadwam agur urnong bebuu.. esuu bassit pay nga step adda nak ditan... Ananusan nak pabaliw baliw mod ko okii?? I'm not attitude ka cute lang kase HAHAH nakaka bading!!
+
+heyyy 2025 to 2027 tan bebuu nagalisto dimen?? Please let's survive this relationship everyday bebu, appreciate every second, minutes, hours and day that we give our relationship a time..
+
+super nagaud, naisend ko nga websites kenkan bebuu total of 20k pesos nukwan, singeren ka nukwa no mauma ka kanyak HAHAHAHA eme!! Ngem dka maigawid bebuu sapay kuma syak latta kanayon mo pilpilyen duray pansamantalang immadayo ka kanyak...
+
+HAPPY NEW YEARR BEBUU SOON DUWA TA MET AG PAPUTOK!! Agan anuss!! 2027 na Yeheyy!!!
+
+I LOVE YOU ALWAYSS.. LOVE NA LOVE KA BEBUUU!! ISAGAD KON TO TALAGA ITI AYAT KO KENKA!! MUAHHHH!!!</div>
+<button id="again" hidden>Read again, my love ❤️</button></section>
+
+<section id="forever"><p class="big" style="font-size:2rem">2025 was our beginning.</p><p>2026 taught us patience.</p><p>2027 is another chapter we will write together.</p><p class="big" style="font-size:4rem">Soon, Bebuu.</p><p>Not just through a screen. But right beside you.</p><p><b>Happy New Year, my Bebuuu!</b><br>I love you always.<br>Isagad ko talaga iti ayat ko kenka.</p><p>More memories, more laughter, more years, and more reasons to choose each other.</p><p>2025 to 2027. And our story is still being written…<br>❤️ Forever yours.</p><button data-a="boom">More fireworks 🎆</button><button data-a="rose">A little surprise for you 💝</button><button data-a="back">Back to our beginning</button></section>
+
+<div id="travel"><div class="big" id="yr">2026</div><h2 id="hello"></h2><button id="party" hidden>Celebrate with me 🎆</button><button id="go" hidden>Continue</button></div>
+<div id="msg"><h2 id="mt"></h2><button id="mx">Close</button></div>
+<button class="tool" id="music" style="left:14px">🎵 Play</button><button class="tool" id="top" style="right:14px">↑</button>
+
+<script>
+// EDIT HERE
+const START='2025-01-01T00:00:00';            // your real anniversary
+const SONG='n5i3QRvPA9Y';                  // YouTube video ID
+
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// particles and fireworks
+const c=$('#fx'),x=c.getContext('2d');let W,H,P=[];
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();onresize=size;
+const R=Math.random,add=o=>{if(P.length<700)P.push({vx:0,vy:0,g:0,life:1,d:.008,s:3,...o})};
+function burst(){const X=W*(.15+R()*.7),Y=H*(.12+R()*.35),col=['#ffd36b','#ff7eb6','#b98cff','#ff4d5e','#5ab4ff'][R()*5|0];
+for(let i=0;i<70;i++){const a=R()*7,v=1+R()*4;add({x:X,y:Y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:.04,d:.014,s:2,col})}}
+function show(n=8){if(calm)n=1;for(let i=0;i<n;i++)setTimeout(burst,i*350);rain(['🌸','❤️','🎊'],25)}
+function rain(e,n,up){for(let i=0;i<n;i++)add({x:R()*W,y:up?H+R()*200:-R()*200,vx:R()-.5,vy:(up?-1:1)*(1+R()*2),t:e[R()*e.length|0],s:14+R()*14,d:.003})}
+(function loop(){x.clearRect(0,0,W,H);
+if(!calm&&R()<.05)add({x:R()*W,y:-10,vx:R()-.5,vy:.6+R(),t:['🌸','✨','❤️'][R()*3|0],s:10+R()*8,d:.002});
+P=P.filter(p=>p.life>0);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=p.g;p.life-=p.d;x.globalAlpha=Math.max(p.life,0);
+if(p.t){x.font=p.s+'px serif';x.fillText(p.t,p.x,p.y)}else{x.strokeStyle=p.col;x.lineWidth=p.s;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*3,p.y-p.vy*3);x.stroke()}}
+requestAnimationFrame(loop)})();
+// music: YouTube player; browsers may hold sound until the first tap
+let yt,ready=false,paused=false;
+const playing=()=>ready&&yt.getPlayerState()===1;
+function music(){if(ready){paused=false;yt.playVideo()}}
+window.onYouTubeIframeAPIReady=()=>{yt=new YT.Player('yt',{width:200,height:200,videoId:SONG,
+playerVars:{autoplay:1,loop:1,playlist:SONG,playsinline:1},
+events:{onReady:()=>{ready=true;yt.setVolume(45);yt.playVideo()},onStateChange:e=>$('#music').textContent=e.data===1?'⏸ Pause':'🎵 Play'}})};
+document.head.append(Object.assign(document.createElement('script'),{src:'https://www.youtube.com/iframe_api'}));
+document.addEventListener('click',e=>{if(!paused&&!playing()&&!e.target.closest('.tool'))music()});
+$('#music').onclick=()=>{if(playing()){paused=true;yt.pauseVideo()}else music()};
+const mute=document.createElement('button');mute.className='tool';mute.style.left='120px';mute.textContent='🔊';document.body.append(mute);
+mute.onclick=()=>{if(!ready)return;const m=!yt.isMuted();m?yt.mute():yt.unMute();mute.textContent=m?'🔇':'🔊'};
+// intro
+const lines=all('#intro>*');lines.forEach((e,i)=>setTimeout(()=>e.classList.add('on'),300+i*(calm?0:1800)));
+const intro=$('#intro');
+setTimeout(()=>{const y=$('#iy');y.style.opacity=0;setTimeout(()=>{y.textContent='2027';y.style.opacity='';show(5)},1600)},calm?1500:6500);
+intro.onclick=e=>{if(e.target.id==='start'){intro.style.opacity=0;intro.style.pointerEvents='none'}};
+// time travel
+function travel(){const t=$('#travel'),y=$('#yr'),h=$('#hello');t.style.display='flex';y.textContent='2026';y.style.transition='2s';h.textContent='';$('#go').hidden=$('#party').hidden=true;
+setTimeout(()=>{y.style.opacity=0;y.style.filter='blur(20px)';rain(['✨'],60,true)},800);
+setTimeout(()=>{y.textContent='2027';y.style.opacity=1;y.style.filter='';h.textContent='Hello, 2027! Another year. Another chance to love each other.';show(12)},3000);
+setTimeout(()=>{h.textContent='HEYYYY BEBUUU!! WE MADE IT TO 2027!';$('#go').hidden=$('#party').hidden=false},6500)}
+$('#party').onclick=()=>show(12);$('#go').onclick=()=>{$('#travel').style.display='none';location.hash='ldr'};
+// buttons
+const say=t=>{$('#mt').textContent=t;$('#msg').style.display='flex'};$('#mx').onclick=()=>$('#msg').style.display='none';
+const acts={secret:()=>say('Even from far away, you are the one I choose every day, Bebuu. ❤️'),kiss:()=>rain(['💋','💕','😘'],40,true),travel,boom:()=>show(),rose:()=>{rain(['🌹'],120);say('Secret: my favorite place is wherever you are. Soon, right beside you. 🌹')},back:()=>{scrollTo(0,0);intro.style.opacity=1;intro.style.pointerEvents='auto'}};
+all('[data-a]').forEach(b=>b.onclick=()=>acts[b.dataset.a]());
+// letter
+$('#open').onclick=$('#again').onclick=()=>{const p=$('#paper');$('#env').textContent='💔';setTimeout(()=>{$('#env').style.display='none';$('#open').hidden=true;$('#again').hidden=false;p.style.display='none';p.offsetWidth;p.style.display='block';p.scrollIntoView()},600);rain(['🌹','🌸'],30)};
+// counter
+function count(){const s=new Date(START),now=new Date();let m=(now.getFullYear()-s.getFullYear())*12+now.getMonth()-s.getMonth();const at=k=>{const d=new Date(s);d.setMonth(d.getMonth()+k);return d};if(at(m)>now)m--;let r=Math.max(0,now-at(m))/1000|0;
+const v=[m/12|0,m%12,r/86400|0,r/3600%24|0,r/60%60|0,r%60];$('#count').innerHTML=['Years','Months','Days','Hours','Minutes','Seconds'].map((l,i)=>`<div><b>${v[i]}</b>${l}</div>`).join('')}
+count();setInterval(count,1000);
+// scroll, nav, finale
+onscroll=()=>$('#bar').style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%';$('#top').onclick=()=>scrollTo(0,0);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;all('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id));
+if(e.target.id==='forever'){all('#forever p').forEach((p,i)=>setTimeout(()=>p.classList.add('on'),i*1300));setTimeout(()=>show(10),9000)}}),{threshold:.3});
+all('section').forEach(s=>io.observe(s));
+</script></body></html>
